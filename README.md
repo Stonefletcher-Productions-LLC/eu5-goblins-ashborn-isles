@@ -1,6 +1,15 @@
 # Goblins of the Ashborn Isles
 
+**[Join the Discord](https://discord.gg/9Y5GVYTxf)** for news, bug reports and playtests. Website: [stonefletcher.com](https://stonefletcher.com). Made by Stonefletcher Productions LLC.
+
 Working copy: `E:\Codex_EU5_Modding\goblins-ashborn-isles`. Repository: [GitHub](https://github.com/Stonefletcher-Productions-LLC/eu5-goblins-ashborn-isles) (Bitbucket was a temporary home from October 12 to 22; its history was rebuilt onto GitHub in PR #13).
+
+**0.6.10 — Fiefdom names and the Gathering panel.**
+
+- **Fiefdoms keep their own name.** A goblin crown made into a fiefdom (or joined in a union) under another crown no longer takes its overlord's clan name. Before, conquering Reefhook and making it a Cindermaw fiefdom renamed it "Cindermaw". Crowns already renamed this way get their own name and flag back on the next monthly tick. When the crown gets its own ruler again, it takes that ruler's clan name as before.
+- **Gathering panel for 1.4:** the Gathering's rules now sit in the situation dropdown, together with a list of your pacts.
+
+Built for **EU5 1.4**. 0.6.9 campaigns continue after a restart; no new campaign is needed. In multiplayer, every player needs the same version. Not yet tested in game. All 0.6.9 changes remain included.
 
 **0.6.9 — Ready for EU5 1.4.**
 
@@ -80,7 +89,7 @@ Built for **EU5 1.3.11**. Restart before playing. Existing 0.6.3 saves can use t
 
 ![Goblins of the Ashborn Isles banner](art/workshop/0.6.0/banner.jpg)
 
-[0.6.9 release notes](RELEASE_NOTES_0.6.9.md) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3814944518)
+[0.6.10 release notes](RELEASE_NOTES_0.6.10.md) | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3814944518)
 
 Fire rose from the Atlantic. When the smoke cleared, goblin kingdoms stood among the new volcanic islands between the Azores and Portugal. Captains claimed sheltered harbors, smiths built their forges beneath black ridges, and rival houses began arguing over who should lead them.
 
@@ -201,7 +210,7 @@ At home, the **Ashen Covenant** provides twelve sacred sites, traditions, rites,
 
 Built for **EU5 1.4**. Start a **new 1337 campaign**; saves from 0.6.8 and EU5 1.3 do not carry over.
 
-- Subscribe through the Workshop, or download **Goblins_Ashborn_Isles_0.6.9.zip** from the release above, extract it and run **Install-Goblins.cmd** with EU5 closed.
+- Subscribe through the Workshop, or download **Goblins_Ashborn_Isles_0.6.10.zip** from the release above, extract it and run **Install-Goblins.cmd** with EU5 closed.
 - Enable only one Goblins copy and disable the old Gathering Prototype add-on. Restart before playing.
 - Existing 0.6.0 saves can receive the clan-flag repair after restart and the next monthly pulse; that repair alone needs no new campaign.
 - Other map, terrain and starting-world mods may conflict. Keep separate saves.
@@ -214,8 +223,8 @@ Development packaging creates the player installer by default. Use `python tools
 
 The complete 0.6.1 static build, economy, connected-province, portrait asset and voyage script checks have passed. The city/wharf/seeded-trade follow-up passed full static validation, clean-source reconstruction and isolated installation; all 1,977 delivered files matched the build. These checks are separate from in-game confirmation of production, trade, UI rendering, portraits and save behavior. Multiplayer and achievements are unverified; dedicated foreign invasion ambitions and fear mechanics are not included.
 
-[Report a problem](https://steamcommunity.com/sharedfiles/filedetails/?id=3814944518) in the Workshop comments with your version, clan, enabled mods and steps to reproduce it. Screenshots and relevant saves help. See the [release history](RELEASE_NOTES.md) and [playtest checklist](TESTING.md) for more detail.
+[Report a problem](https://steamcommunity.com/sharedfiles/filedetails/?id=3814944518) in the Workshop comments or on [Discord](https://discord.gg/9Y5GVYTxf) with your version, clan, enabled mods and steps to reproduce it. Screenshots and relevant saves help. See the [release history](RELEASE_NOTES.md) and [playtest checklist](TESTING.md) for more detail.
 
 ## Credits
 
-Original setting and development by Stonefletcher. Base goblin infantry model: Quaternius, Ultimate Animated Character Pack (CC0). Music was generated with ElevenLabs Music v2 and local ACE-Step 1.5 (MIT). Paintings, banner and thumbnail use AI-generated artwork; map diagrams use the mod's generated geography. Europa Universalis V and its original assets belong to Paradox Interactive. This is an unofficial mod.
+Original setting and development by Stonefletcher Productions LLC ([stonefletcher.com](https://stonefletcher.com)). Base goblin infantry model: Quaternius, Ultimate Animated Character Pack (CC0). Music was generated with ElevenLabs Music v2 and local ACE-Step 1.5 (MIT). Paintings, banner and thumbnail use AI-generated artwork; map diagrams use the mod's generated geography. Europa Universalis V and its original assets belong to Paradox Interactive. This is an unofficial mod.
